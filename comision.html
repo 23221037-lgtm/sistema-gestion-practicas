@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>SITRAP - Comisión Evaluadora</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="layout">
+
+<aside class="sidebar">
+  <div class="brand">
+    <div class="logo">
+      <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M6 2h9l5 5v15H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"/>
+        <path d="M14 2v6h6"/>
+        <path d="M8 13h8M8 17h6"/>
+      </svg>
+    </div>
+    <strong>SITRAP</strong>
+  </div>
+  <p class="brand-sub">Sistema de Gestión y Trazabilidad</p>
+  <div class="side-current">▤ Vista de la comisión</div>
+  <a class="side-exit" href="index.html">← Salir y elegir otra vista</a>
+</aside>
+
+<main class="main">
+
+  <section class="heading">
+    <div>
+      <h1>Bandeja de la Comisión Evaluadora</h1>
+      <p>Revisa y registra el dictamen de los expedientes asignados.</p>
+    </div>
+  </section>
+
+  <section class="summary">
+    <article><p>Expedientes pendientes</p><strong>8</strong></article>
+    <article><p>Próximos a vencer</p><strong>2</strong></article>
+    <article><p>Expedientes revisados</p><strong>5</strong></article>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <div><h2>Expedientes asignados</h2><p>Ordenados por cercanía al límite de 15 días hábiles.</p></div>
+      <span class="pill">Límite: 15 días hábiles</span>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Expediente</th><th>Estudiante</th><th>Fecha de asignación</th>
+            <th>Días transcurridos</th><th>Estado</th><th>Documento</th><th>Acción</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="urgent-row">
+            <td><strong>EXP-2026-00431</strong></td><td>María López</td><td>01/07/2026</td>
+            <td><strong>14 días</strong></td><td><span class="status urgent">Urgente</span></td>
+            <td><span class="fake-link">Ver PDF</span></td><td><span class="fake-btn primary">Evaluar</span></td>
+          </tr>
+          <tr>
+            <td><strong>EXP-2026-00458</strong></td><td>Juan Pérez</td><td>05/07/2026</td>
+            <td><strong>10 días</strong></td><td><span class="status pending">Pendiente</span></td>
+            <td><span class="fake-link">Ver PDF</span></td><td><span class="fake-btn primary">Evaluar</span></td>
+          </tr>
+          <tr>
+            <td><strong>EXP-2026-00420</strong></td><td>Carlos Ruiz</td><td>08/07/2026</td>
+            <td><strong>7 días</strong></td><td><span class="status review">En revisión</span></td>
+            <td><span class="fake-link">Ver PDF</span></td><td><span class="fake-btn primary">Evaluar</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <div><h2>Dictamen rápido</h2><p>Vista estática del registro de evaluación del expediente seleccionado.</p></div>
+    </div>
+
+    <div class="decision-info">
+      <div><span>EXPEDIENTE</span><strong>EXP-2026-00431</strong></div>
+      <div><span>ESTUDIANTE</span><strong>María López</strong></div>
+      <div class="document"><span>DOCUMENTO</span><strong>Informe final de prácticas.pdf</strong></div>
+    </div>
+
+    <div class="pdf-bar">▱ Ver PDF</div>
+
+    <div class="decision-options">
+      <div class="decision-option selected"><strong>Aprobado</strong><span>Registrar nota</span></div>
+      <div class="decision-option"><strong>Observado</strong><span>Solicitar correcciones</span></div>
+    </div>
+
+    <div class="decision-form">
+      <div class="fake-field"><label>Nota</label><div class="field-box">16</div></div>
+      <div class="fake-field">
+        <label>Correcciones</label>
+        <div class="field-box">Revisar anexos, completar firma del asesor y adjuntar evidencias en PDF.</div>
+      </div>
+      <span class="fake-btn">Cancelar</span>
+      <span class="fake-btn primary">Guardar dictamen</span>
+    </div>
+  </section>
+
+</main>
+</div>
+</body>
+</html>

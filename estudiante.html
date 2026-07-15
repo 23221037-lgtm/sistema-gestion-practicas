@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>SITRAP - Estudiante</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="layout">
+
+<aside class="sidebar">
+  <div class="brand">
+    <div class="logo">
+      <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M6 2h9l5 5v15H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"/>
+        <path d="M14 2v6h6"/>
+        <path d="M8 13h8M8 17h6"/>
+      </svg>
+    </div>
+    <strong>SITRAP</strong>
+  </div>
+  <p class="brand-sub">Sistema de Gestión y Trazabilidad</p>
+  <div class="side-current">🎓 Vista del estudiante</div>
+  <a class="side-exit" href="index.html">← Salir y elegir otra vista</a>
+</aside>
+
+<main class="main">
+
+  <section class="heading">
+    <div>
+      <h1>Hola, Estudiante Juan</h1>
+      <p>Consulta el estado de tu expediente de prácticas.</p>
+    </div>
+    <div class="file-no">
+      <span>Expediente N.°</span>
+      <strong>EXP-2026-00458</strong>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <div><h2>Estado del expediente</h2><p>Seguimiento de la revisión actual.</p></div>
+      <span class="status observed">⚠ Observado</span>
+    </div>
+
+    <div class="process">
+      <div class="step done"><div class="step-icon">✓</div><strong>Entregado</strong><span>02/07/2026</span><span>Completado</span></div>
+      <div class="step done"><div class="step-icon">✓</div><strong>En Comisión</strong><span>05/07/2026</span><span>Completado</span></div>
+      <div class="step current"><div class="step-icon">!</div><strong>Observado</strong><span>14/07/2026</span><span>Etapa actual</span></div>
+      <div class="step"><div class="step-icon">◷</div><strong>Sustentación</strong><span>Pendiente</span><span>Por programar</span></div>
+    </div>
+  </section>
+
+  <section class="student-grid">
+    <article class="observation">
+      <div>
+        <div class="warning">⚠</div>
+        <h2>Tu expediente tiene observaciones pendientes.</h2>
+        <p>
+          La comisión evaluadora ha solicitado corregir algunos aspectos de tu informe.
+          Debes presentar la subsanación antes del 19 de julio de 2026.
+        </p>
+      </div>
+
+      <div class="deadline">
+        <strong>3 días hábiles restantes</strong>
+        <span>Fecha límite: 19/07/2026</span>
+        <span>Plazo máximo: 5 días hábiles</span>
+      </div>
+
+      <div class="obs-actions">
+        <span class="fake-btn">Ver observaciones</span>
+        <span class="fake-btn primary">Subir PDF corregido</span>
+      </div>
+    </article>
+
+    <article class="card review-box">
+      <h2>Revisión actual</h2>
+      <div class="review-item"><span>DOCUMENTO</span><strong>Informe final de prácticas</strong></div>
+      <div class="review-item"><span>ASIGNADO A</span><strong>Comisión Evaluadora</strong></div>
+      <div class="review-item"><span>ÚLTIMO MOVIMIENTO</span><strong>Observado el 14/07/2026</strong></div>
+    </article>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <div><h2>Documentos de mi expediente</h2><p>Archivos PDF registrados en el trámite.</p></div>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Documento</th><th>Fecha</th><th>Estado</th><th>Acción</th></tr></thead>
+        <tbody>
+          <tr><td>Solicitud de prácticas</td><td>02/07/2026</td><td><span class="status approved">Aprobado</span></td><td><span class="fake-link">Ver PDF</span></td></tr>
+          <tr><td>Carta de aceptación</td><td>02/07/2026</td><td><span class="status approved">Aprobado</span></td><td><span class="fake-link">Ver PDF</span></td></tr>
+          <tr><td>Informe final</td><td>10/07/2026</td><td><span class="status observed">Observado</span></td><td><span class="fake-link">Ver observaciones</span></td></tr>
+          <tr><td>Informe corregido</td><td>Sin enviar</td><td><span class="status pending">Pendiente</span></td><td><span class="fake-link">Subir PDF</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+</main>
+</div>
+</body>
+</html>
